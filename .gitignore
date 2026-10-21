@@ -1,0 +1,32 @@
+# KiCad project sources
+*.kicad_pcb
+*.kicad_pro
+*.kicad_prl
+*.kicad_sch
+*.kicad_sym
+*.kicad_wks
+*.kicad_dru
+*.pretty/
+
+# Manufacturing and assembly outputs
+*.gbr
+*.ger
+*.drl
+*.pos
+*.net
+*.rpt
+*.xml
+*.csv
+*.xlsx
+*.zip
+production/
+
+# Local project and temporary files
+.history/
+tmp/
+3D Models/
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*~
