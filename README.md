@@ -34,7 +34,7 @@ Version 1 should be treated as an unvalidated engineering prototype.
 
 ![Version 2 3D preview](3dview.png)
 
-<video src="1794640275120_2376031310329455138_g777091794958596371.mp4" controls width="360" title="Assembled Version 2 board"></video>
+![Version 2 assembled board](ver2_board.gif)
 
 Version 2 includes hardware corrections based on the Version 1 bring-up results. Initial bench bring-up has confirmed the following:
 
@@ -60,7 +60,8 @@ These PDFs are static exports. They are not a substitute for the editable PCB de
 | --- | --- |
 | `mach_khong.jpg` | Photograph of the fabricated Version 1 bare PCBs |
 | `3dview.png` | 3D preview of the revised board |
-| `1794640275120_2376031310329455138_g777091794958596371.mp4` | Handheld video of the assembled Version 2 board |
+| `ver2_board.gif` | Animated GIF preview of the assembled Version 2 board |
+| `1794640275120_2376031310329455138_g777091794958596371.mp4` | Original handheld video of the assembled Version 2 board |
 | `STM32_DevBoard-F_Cu.pdf` | Front copper layer export |
 | `STM32_DevBoard-GND_Cu.pdf` | Ground plane layer export |
 | `STM32_DevBoard-PWR_Cu.pdf` | Power plane layer export |
