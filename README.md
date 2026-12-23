@@ -1,96 +1,157 @@
-# UTT F405 V2 — Flight Controller
+<div align="center">
 
-![Status](https://img.shields.io/badge/Version%202-Flight%20Tested-1a7f37)
-![MCU](https://img.shields.io/badge/MCU-STM32F405-2a6799)
-![IMU](https://img.shields.io/badge/IMU-ICM--42688--P-2a6799)
-![OSD](https://img.shields.io/badge/OSD-AT7456E%20%2B%20HD-2a6799)
-![Firmware](https://img.shields.io/badge/Betaflight%20%7C%20ArduPilot-0969da)
+<a href="https://youtube.com/shorts/zezA9BisyL8" target="_blank">
+  <img src="assets/hero_banner.png" alt="UTT F405 V2 — STM32F405 Flight Controller" width="100%" />
+</a>
 
-> **UAV UTT Club (Dat UAV)** · Custom `30.5 × 30.5 mm` STM32F405 Flight Controller
->
-> [Pinout](#pinout) · [Flight Test](#flight-test) · [Specifications](#technical-specifications) · [Ports & UARTs](#ports--uarts) · [Wiring Guide](docs/wiring-guide.md) · [Firmware](docs/firmware-setup.md) · [PCB PDFs](#pcb-layers)
+<br/><br/>
 
----
+[![Watch Flight Test](https://img.shields.io/badge/▶_WATCH_FLIGHT_TEST-YouTube_Shorts-FF0033?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/shorts/zezA9BisyL8)
+[![UAV UTT Club](https://img.shields.io/badge/UAV_UTT_CLUB-Website-FF5E00?style=for-the-badge&logo=cloudflare&logoColor=white)](https://uavutt.utt-uav-club.workers.dev/)
+[![Betaflight](https://img.shields.io/badge/Betaflight-UTTF405-1E293B?style=for-the-badge)](docs/firmware-setup.md)
+[![ArduPilot](https://img.shields.io/badge/ArduPilot-UTTF405-1E293B?style=for-the-badge)](docs/firmware-setup.md)
 
-## Pinout
+<p>
+  <a href="#flight-test"><b>Flight Test</b></a> &nbsp;·&nbsp;
+  <a href="#pinout"><b>Pinout</b></a> &nbsp;·&nbsp;
+  <a href="#technical-specifications"><b>Specifications</b></a> &nbsp;·&nbsp;
+  <a href="#ports--uarts"><b>Ports &amp; UARTs</b></a> &nbsp;·&nbsp;
+  <a href="docs/wiring-guide.md"><b>Wiring Guide</b></a> &nbsp;·&nbsp;
+  <a href="docs/firmware-setup.md"><b>Firmware</b></a> &nbsp;·&nbsp;
+  <a href="print-card/"><b>Print Card</b></a>
+</p>
 
-![UTT F405 V2 Pinout](pinout_utt_f405_v2.png)
-
-> [!TIP]
-> **`↑ FRONT` = ESC (`J2`) edge** · Full connector & analog wiring in [docs/wiring-guide.md](docs/wiring-guide.md).
+</div>
 
 ---
 
 ## Flight Test
 
-*Click any preview to open the full 720p MP4 video.*
+<div align="center">
+  <a href="https://youtube.com/shorts/zezA9BisyL8" target="_blank">
+    <img src="assets/youtube_flight_card.png" alt="Watch UTT F405 V2 Flight Test on YouTube Shorts" width="100%" />
+  </a>
+</div>
 
-| Outdoor Flight & Live OSD | Bench & Betaflight Config | Assembled V2 Board |
-| :---: | :---: | :---: |
-| [![Flight Test](test_fc_fly.gif)](test_fc_fly.mp4) | [![Betaflight Config](config.gif)](config.mp4) | [![V2 Hardware](ver2_board.gif)](1794640275120_2376031310329455138_g777091794958596371.mp4) |
-| [`test_fc_fly.mp4`](test_fc_fly.mp4) | [`config.mp4`](config.mp4) | [`ver2_board.mp4`](1794640275120_2376031310329455138_g777091794958596371.mp4) |
+<br/>
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://youtube.com/shorts/zezA9BisyL8" target="_blank">
+        <img src="test_fc_fly.gif" alt="UTT F405 V2 Outdoor Flight & Live OSD" height="270" />
+      </a><br/>
+      <b>Outdoor Flight &amp; OSD</b><br/>
+      <a href="https://youtube.com/shorts/zezA9BisyL8"><b>▶ YouTube Shorts</b></a> · <a href="test_fc_fly.mp4">MP4</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="config.mp4">
+        <img src="config.gif" alt="Bench & Betaflight Config" height="270" />
+      </a><br/>
+      <b>Bench &amp; Betaflight</b><br/>
+      <a href="config.mp4">▶ 720p MP4</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="1794640275120_2376031310329455138_g777091794958596371.mp4">
+        <img src="ver2_board.gif" alt="Assembled V2 Hardware" height="270" />
+      </a><br/>
+      <b>Assembled V2 Board</b><br/>
+      <a href="1794640275120_2376031310329455138_g777091794958596371.mp4">▶ MP4</a>
+    </td>
+  </tr>
+</table>
+</div>
+
+---
+
+## Pinout
+
+<div align="center">
+  <img src="pinout_utt_f405_v2.png" alt="UTT F405 V2 Pinout Diagram" width="100%" />
+</div>
+
+> [!TIP]
+> **`↑ FRONT` = ESC (`J2`) edge** · Full wiring & analog camera setup in **[docs/wiring-guide.md](docs/wiring-guide.md)**.
 
 ---
 
 ## Technical Specifications
 
+<table>
+  <tr>
+    <td valign="top" width="50%">
+
 ### Core & Sensors
 | Item | Spec |
 | :--- | :--- |
-| **MCU** | `STM32F405RGT6` · 168 MHz · 1 MB Flash · 192 KB RAM |
-| **IMU** | `ICM-42688-P` (SPI1 · dedicated low-noise 3.3V LDO) |
+| **MCU** | `STM32F405RGT6` · 168 MHz · 1 MB Flash |
+| **IMU** | `ICM-42688-P` (SPI1 · dedicated 3.3V LDO) |
 | **Barometer** | `DPS368` (I2C1 `0x76`) |
 | **Blackbox** | `W25Q128` · 16 MB Flash (SPI3) |
-| **OSD** | `AT7456E` Analog OSD (SPI3) + Digital HD MSP |
+| **OSD** | `AT7456E` Analog OSD + Digital HD MSP |
+
+</td>
+    <td valign="top" width="50%">
 
 ### Power Supply
 | Rail | Spec |
 | :--- | :--- |
-| **Battery In** | **3S – 6S LiPo** · TVS 28V (`SMAJ28A`) + Reverse-Polarity Protection |
-| **5V BEC** | **5V / 2A** (`TPS62933`) — GPS, RX, Servo, Analog Cam, Buzzer |
-| **10V BEC** | **10V / 2A** (`TPS62933`) — Digital HD VTX (`J11`) |
-| **3.3V LDO** | Dual `LP5912-3.3` (General 3.3V + Clean IMU 3.3V) |
+| **Battery In** | **3S – 6S LiPo** · TVS 28V + Rev-Polarity |
+| **5V BEC** | **5V / 2A** (`TPS62933`) — Peripherals |
+| **10V BEC** | **10V / 2A** (`TPS62933`) — HD VTX (`J11`) |
+| **3.3V LDO** | Dual `LP5912-3.3` (MCU + Clean IMU) |
+| **USB** | USB-C (`USBLC6` ESD · `VBUS` detect) |
+
+</td>
+  </tr>
+</table>
+
+### Interfaces & Mechanical
+| UARTs | PWM | Extra I/O | Size & Mount | Firmware |
+| :---: | :---: | :---: | :---: | :---: |
+| **5 × UART**<br/>(`1 / 3 / 4 / 5 / 6`) | **4 × Motor**<br/>`+ 1 × Servo` | `I2C1` · `VBAT` (11:1)<br/>`CUR` · `CC` · `BZ` · `SWD` | `37.5 × 37.5 mm`<br/>**`30.5 × 30.5 mm`** | **Betaflight**<br/>**ArduPilot** |
 
 > [!CAUTION]
 > **VTX `J11` outputs `10V`.** Never connect a 5V-only analog VTX (e.g., SpeedyBee TX800) to `10V` — use a **`5V`** pad instead.
-
-### Interfaces & Mechanical
-| Item | Spec |
-| :--- | :--- |
-| **UARTs** | 5 × UART (`UART1 / 3 / 4 / 5 RX / 6 SBUS`) + USB-C |
-| **PWM** | 4 × Motor (`M1–M4`) + 1 × Servo (`SERVO1`) |
-| **Other I/O** | `I2C1` · `VBAT` (11:1) · `CUR` · `CC` (`PA4`) · Buzzer · SWD · `BOOT` |
-| **Dimensions** | `37.5 × 37.5 mm` (`40.1 mm` w/ USB-C) · 4-Layer PCB |
-| **Mounting** | **`30.5 × 30.5 mm`** (M4 / M3 silicone grommets) |
-| **Firmware** | **Betaflight** (`UTTF405`) · **ArduPilot** (`UTTF405`) |
 
 ---
 
 ## Ports & UARTs
 
-### Top Connectors (`JST-GH 1.25 mm`)
+<table>
+  <tr>
+    <td valign="top" width="48%">
+
+### Top Connectors (`JST-GH 1.25mm`)
 | Port | Ref | Pin Order |
 | :--- | :---: | :--- |
-| **ESC** | `J2` (8P) | `M4` · `M3` · `M2` · `M1` · `RX5` · `CUR` · `GND` · `VBAT` |
-| **GPS** | `J12` (6P) | `5V` · `GND` · `SCL` · `SDA` · `RX4` · `TX4` |
-| **SERVO** | `J3` (3P) | `5V` · `GND` · `SERVO1` |
-| **VTX (HD)** | `J11` (6P) | `10V` · `GND` · `TX3` · `RX3` · `GND` · `SBUS` |
-| **RX** | `J10` (4P) | `TX1` · `RX1` · `GND` · `5V` |
+| **ESC** | `J2` | `M4 · M3 · M2 · M1 · RX5 · CUR · GND · VBAT` |
+| **GPS** | `J12` | `5V · GND · SCL · SDA · RX4 · TX4` |
+| **SERVO** | `J3` | `5V · GND · SERVO1` |
+| **VTX** | `J11` | `10V · GND · TX3 · RX3 · GND · SBUS` |
+| **RX** | `J10` | `TX1 · RX1 · GND · 5V` |
 
-### Bottom Solder Pads
-- **Analog Cam & OSD** *(front edge, next to ESC)*: `5V` · `G` · `VOUT` *(to VTX)* · `VIN` *(from Cam)* · `CC` *(PA4)*
-- **Backup Pads**: Full solder pads for ESC, GPS, RX, VTX, Servo
-- **Buzzer & SWD**: `5V` · `BZ` (`PB12`) | `DIO` · `CLK` · `RST` · `3.3V`
+</td>
+    <td valign="top" width="52%">
 
 ### Serial Mapping
-| UART | Connector | Betaflight | ArduPilot | Default Use |
-| :--- | :--- | :--- | :--- | :--- |
-| `USB` | `J4` USB-C | `USB VCP` | `SERIAL0` | Configurator / MAVLink |
-| `USART1` | `J10` RX | `UART1` | `SERIAL1` | ELRS / CRSF Receiver |
-| `USART3` | `J11` VTX | `UART3` | `SERIAL2` | HD VTX (MSP) / Tramp / SmartAudio |
-| `UART4` | `J12` GPS | `UART4` | `SERIAL3` | GPS |
-| `UART5` | `J2` ESC | `UART5` | `SERIAL4` | ESC Telemetry (`RX` only) |
-| `USART6` | `J11` SBUS | `UART6` | `SERIAL5` | Inverted SBUS (`RX` only) |
+| UART | Port | Betaflight | ArduPilot | Default |
+| :--- | :--- | :---: | :---: | :--- |
+| `USB` | `J4` | `VCP` | `SERIAL0` | Config / MAVLink |
+| `USART1` | `J10` | `UART1` | `SERIAL1` | ELRS / CRSF |
+| `USART3` | `J11` | `UART3` | `SERIAL2` | HD VTX / Tramp |
+| `UART4` | `J12` | `UART4` | `SERIAL3` | GPS |
+| `UART5` | `J2` | `UART5` | `SERIAL4` | ESC Telemetry |
+| `USART6` | `J11` | `UART6` | `SERIAL5` | Inverted SBUS |
+
+</td>
+  </tr>
+</table>
+
+- **Bottom Analog Cam & OSD Pads** *(front edge, beside ESC)*: `5V` · `G` · `VOUT` *(→ VTX)* · `VIN` *(← Cam)* · `CC` (`PA4`)
+- **Bottom Extras**: Full backup pads for all 5 ports · Buzzer (`5V` · `BZ`) · SWD (`DIO` · `CLK` · `RST` · `3.3V`)
+- **Quick Setup**: Hold **`BOOT`** + USB-C for DFU · IMU align `CW0_DEG` (Betaflight) / `ROTATION_ROLL_180` (ArduPilot) · [Wiring Guide](docs/wiring-guide.md) · [Firmware Setup](docs/firmware-setup.md)
 
 <details>
 <summary><b>STM32F405 Full Pin & Timer Map</b></summary>
@@ -100,39 +161,47 @@
 | **Motors / Servo** | `M1: PB0` · `M2: PB1` · `M3: PA3` · `M4: PA2` · `SERVO1: PC9` |
 | **SPI1 (IMU)** | `SCK: PA5` · `MISO: PA6` · `MOSI: PA7` · `CS: PC4` · `EXTI: PC5` |
 | **SPI3 (Flash + OSD)** | `SCK: PC10` · `MISO: PC11` · `MOSI: PC12` · `FLASH_CS: PB5` · `OSD_CS: PB3` |
-| **I2C1** | `SCL: PB8` · `SDA: PB7` |
-| **ADC** | `VBAT: PC3` (scale `110` / `11.0`) · `CUR: PC2` |
+| **I2C1 & ADC** | `SCL: PB8` · `SDA: PB7` · `VBAT: PC3` (`11:1`) · `CUR: PC2` |
 | **Misc** | `CAM_CC: PA4` · `BUZZER: PB12` · `LED0: PB13` · `LED1: PB14` · `VBUS: PA9` |
 
 </details>
 
 ---
 
-## Quick Setup
+## Hardware & Downloads
 
-- **DFU Mode:** Hold `BOOT` while plugging in USB-C.
-- **IMU Alignment:** Betaflight `CW0_DEG` · ArduPilot `ROTATION_ROLL_180`.
-- **Full Guides:** [Wiring Guide](docs/wiring-guide.md) · [Firmware Setup](docs/firmware-setup.md)
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="44%">
+      <img src="3dview.png" alt="UTT F405 V2 3D Preview" height="230" /><br/>
+      <b>V2 3D CAD Preview</b><br/>
+      <sub>Flight Tested · Fixed DFU &amp; SPI3 OSD Buffer</sub>
+    </td>
+    <td align="center" width="56%">
+      <a href="print-card/">
+        <img src="print-card/Thiep_UTT_F405_V2_CamDen_90x55mm.png" alt="UTT F405 V2 Official Print Card" height="230" />
+      </a><br/>
+      <b>Official Print Card (90 × 55 mm · 600 DPI)</b><br/>
+      <a href="print-card/"><b>Download Card &amp; QR Files →</b></a>
+    </td>
+  </tr>
+</table>
+</div>
 
----
-
-## Hardware & PCB Layers
-
-| Rev | Status | Highlights |
-| :---: | :--- | :--- |
-| **V2** | **Flight Tested** | Fixed DFU & `SPI3` OSD buffer (`U3`), verified IMU, Baro, live Analog OSD & outdoor flight. |
-| **V1** | Prototype | Initial bring-up board *(known DFU / OSD / Flash issues resolved in V2)*. |
-
-![Version 2 3D Preview](3dview.png)
+- **PCB Copper Layers (PDF):** [Front (`F.Cu`)](STM32_DevBoard-F_Cu.pdf) · [Ground (`GND`)](STM32_DevBoard-GND_Cu.pdf) · [Power (`PWR`)](STM32_DevBoard-PWR_Cu.pdf) · [Bottom (`B.Cu`)](STM32_DevBoard-B_Cu.pdf)
 
 <details>
-<summary><b>Version 1 Bare PCB Photo</b></summary>
+<summary><b>Version 1 Prototype Archive</b></summary>
+
+Early bring-up board *(DFU, analog OSD SPI level-shift, and flash bus issues resolved in V2)*.
 
 ![Version 1 bare PCB](mach_khong.jpg)
 
 </details>
 
-### PCB Layers
-[Front (`F.Cu`)](STM32_DevBoard-F_Cu.pdf) · [Ground (`GND`)](STM32_DevBoard-GND_Cu.pdf) · [Power (`PWR`)](STM32_DevBoard-PWR_Cu.pdf) · [Bottom (`B.Cu`)](STM32_DevBoard-B_Cu.pdf)
+---
 
-> *Note: Custom development hardware — verify power polarity and `10V`/`5V` rails before plugging in a LiPo.*
+<div align="center">
+  <sub><b>UAV UTT Club</b> · Designed by <b>Dat UAV</b> · <a href="https://uavutt.utt-uav-club.workers.dev/">uavutt.utt-uav-club.workers.dev</a> · Always verify power polarity &amp; 10V/5V rails before plugging in a LiPo.</sub>
+</div>
